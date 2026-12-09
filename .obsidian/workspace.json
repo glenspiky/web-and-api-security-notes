@@ -56,12 +56,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "api-hacking/02-classic-auth-attack/03-JWT-abuse/04-the-jwt-crack-attack.md",
+                "file": "api-hacking/03-fuzzing/04-detecting-anomalies.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04-the-jwt-crack-attack"
+              "title": "04-detecting-anomalies"
             }
           }
         ],
@@ -251,16 +251,25 @@
   },
   "active": "ee55ef75e0367108",
   "lastOpenFiles": [
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse/03-the-algorithm-switch-attack.md",
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse/04-the-jwt-crack-attack.md",
+    "api-hacking/03-fuzzing/03-choosing-fuzzing-payloads.md",
+    "api-hacking/03-fuzzing/04-detecting-anomalies.md",
+    "api-hacking/03-fuzzing/02-effective-fuzzing.md",
+    "api-hacking/03-fuzzing/01-fuzzing.md",
+    "api-hacking/02-classic-auth-attack/03-JWT-abuse/01-recognizing-and-analyzing-JWTs.md",
+    "api-hacking/03-fuzzing",
+    "api-hacking/Untitled.md",
+    "api-hacking/02-classic-auth-attack/01-brute-forcing/01-passwd-brute-force-attacks.md",
     "web-hacking/graphql/01-fundamentals.md",
+    "web-hacking/graphql/02-attacking-graphql.md",
+    "api-hacking/02-classic-auth-attack/03-JWT-abuse/04-the-jwt-crack-attack.md",
+    "api-hacking/02-classic-auth-attack/04-fuzing",
+    "api-hacking/02-classic-auth-attack/03-JWT-abuse/03-the-algorithm-switch-attack.md",
     "web-hacking/01-methodology/01-application-analysis/03-javascript.md",
     "web-hacking/graphql",
     "web-hacking/01-methodology/01-application-analysis/01-the-big-6-questions.md",
     "web-hacking/01-methodology/01-application-analysis/05-heat-mapping.md",
     "web-hacking/01-methodology/01-application-analysis/04-parameter-analysis.md",
     "web-hacking/01-methodology/01-application-analysis/02-spidering.md",
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse/01-recognizing-and-analyzing-JWTs.md",
     "api-hacking/02-classic-auth-attack/03-JWT-abuse/02-the none-attack.md",
     "README.md",
     "api-hacking/02-classic-auth-attack/02-forging-tokens/brute-forcing-predictable-tokens.md",
@@ -279,15 +288,6 @@
     "api-hacking",
     "api-hacking/02-classic-auth-attack/01-brute-forcing/04-including-base64-auth-in-brute-force-attacks.md",
     "api-hacking/02-classic-auth-attack/02-forging-tokens",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/04-password-spraying.md",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/01-passwd-brute-force-attacks.md",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/02-passed-reset-and-MFA-brute-force-attack.md",
-    "api-hacking/02-classic-auth-attack",
-    "api-hacking/01-recon/01-docs.md",
-    "api-hacking/01-recon/05-exccessive-data-exposures.md",
-    "api-hacking/01-recon/04-security-configurations.md",
-    "api-hacking/01-recon/03-info-disclosures.md",
-    "api-hacking/01-recon/02-reverse-engeneering-apis.md"
+    "api-hacking/02-classic-auth-attack/01-brute-forcing/04-password-spraying.md"
   ]
 }

@@ -11,3 +11,10 @@ It has only 5 datatypes:
 - Boolean
 It is strictly typed 
 It has enums
+
+## Common bugs 
+DOS
+Info disclosure
+authentication and auth
+rate limiting
+CSRF
