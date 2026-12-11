@@ -56,12 +56,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "api-hacking/03-fuzzing/04-detecting-anomalies.md",
+                "file": "api-hacking/03-fuzzing/fuzzing-deep-with-burp.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04-detecting-anomalies"
+              "title": "fuzzing-deep-with-burp"
             }
           }
         ],
@@ -249,16 +249,30 @@
       "bases:Create new base": false
     }
   },
-  "active": "ee55ef75e0367108",
+  "active": "37c8b08454d58568",
   "lastOpenFiles": [
-    "api-hacking/03-fuzzing/03-choosing-fuzzing-payloads.md",
-    "api-hacking/03-fuzzing/04-detecting-anomalies.md",
+    "images/Pasted image 20261211085637.png",
+    "api-hacking/03-fuzzing/06-fuzzing-wide-with-postman.md",
+    "api-hacking/03-fuzzing/fuzzing-deep-with-burp.md",
+    "api-hacking/03-fuzzing/Untitled",
+    "api-hacking/02-classic-auth-attack/01-brute-forcing/04-password-spraying.md",
+    "api-hacking/02-classic-auth-attack/01-brute-forcing/04-including-base64-auth-in-brute-force-attacks.md",
+    "api-hacking/02-classic-auth-attack/01-brute-forcing/02-passed-reset-and-MFA-brute-force-attack.md",
+    "api-hacking/02-classic-auth-attack/01-brute-forcing/01-passwd-brute-force-attacks.md",
     "api-hacking/03-fuzzing/02-effective-fuzzing.md",
+    "images/Pasted image 20261210083555.png",
+    "images/Pasted image 20261210083543.png",
+    "images/Pasted image 20261210083528.png",
+    "images/Pasted image 20261210081009.png",
+    "images/Pasted image 20261210080906.png",
+    "api-hacking/03-fuzzing/05-fuzzing-wide-and-deep.md",
+    "api-hacking/03-fuzzing/04-detecting-anomalies.md",
+    "api-hacking/01-recon/03-info-disclosures.md",
+    "api-hacking/03-fuzzing/03-choosing-fuzzing-payloads.md",
     "api-hacking/03-fuzzing/01-fuzzing.md",
     "api-hacking/02-classic-auth-attack/03-JWT-abuse/01-recognizing-and-analyzing-JWTs.md",
     "api-hacking/03-fuzzing",
     "api-hacking/Untitled.md",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/01-passwd-brute-force-attacks.md",
     "web-hacking/graphql/01-fundamentals.md",
     "web-hacking/graphql/02-attacking-graphql.md",
     "api-hacking/02-classic-auth-attack/03-JWT-abuse/04-the-jwt-crack-attack.md",
@@ -272,22 +286,13 @@
     "web-hacking/01-methodology/01-application-analysis/02-spidering.md",
     "api-hacking/02-classic-auth-attack/03-JWT-abuse/02-the none-attack.md",
     "README.md",
-    "api-hacking/02-classic-auth-attack/02-forging-tokens/brute-forcing-predictable-tokens.md",
     "api-hacking/02-classic-auth-attack/03-JWT-abuse",
     "Pasted image 20261203102424.png",
-    "api-hacking/02-classic-auth-attack/02-forging-tokens/02-live-token-capture-analysis.md",
     "images",
     "images/Pasted image 20261203101503.png",
-    "api-hacking/02-classic-auth-attack/02-forging-tokens/01-manual-load-analysis.md",
-    "api-hacking/01-recon/06-business-logic-flaws.md",
-    "Welcome.md",
     "web-hacking/01-methodology/01-application-analysis",
-    "web-hacking/Untitled.md",
     "web-hacking/01-methodology",
     "web-hacking",
-    "api-hacking",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/04-including-base64-auth-in-brute-force-attacks.md",
-    "api-hacking/02-classic-auth-attack/02-forging-tokens",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/04-password-spraying.md"
+    "api-hacking"
   ]
 }

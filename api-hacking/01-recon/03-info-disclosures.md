@@ -11,4 +11,8 @@ When making reqs you should review responses for :
 6. account numbers
 7. partner's company names
 8. Any information that your target claims useful
+>**Ypu can use porch-pirate to get postman credentils**
 
+```bash
+porch-pirate -s "docs.coda.com" -l 25 --dump --global
+```
