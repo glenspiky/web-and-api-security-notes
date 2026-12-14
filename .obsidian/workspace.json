@@ -6,7 +6,7 @@
       {
         "id": "e45ed3554ec7f35d",
         "type": "tabs",
-        "dimension": 71.5547703180212,
+        "dimension": 72.48134328358209,
         "children": [
           {
             "id": "8d2a4624d0145afb",
@@ -56,12 +56,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "api-hacking/03-fuzzing/fuzzing-deep-with-burp.md",
+                "file": "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "fuzzing-deep-with-burp"
+              "title": "15-elevation-of-privileges"
             }
           }
         ],
@@ -70,7 +70,7 @@
       {
         "id": "ec1f16ebe3944251",
         "type": "tabs",
-        "dimension": 28.4452296819788,
+        "dimension": 27.51865671641791,
         "children": [
           {
             "id": "81c74e943c4b1a0d",
@@ -249,11 +249,36 @@
       "bases:Create new base": false
     }
   },
-  "active": "37c8b08454d58568",
+  "active": "81c74e943c4b1a0d",
   "lastOpenFiles": [
+    "api-hacking/02-classic-auth-attack/02-forging-tokens/brute-forcing-predictable-tokens.md",
+    "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
+    "web-hacking/01-methodology/02-threat-modeling/14-denial-of-service.md",
+    "web-hacking/01-methodology/02-threat-modeling/13-information-disclosure.md",
+    "Pasted image 20261212100236.png",
+    "web-hacking/01-methodology/02-threat-modeling/12-repudiation.md",
+    "web-hacking/01-methodology/02-threat-modeling/11-tampering.md",
+    "web-hacking/01-methodology/02-threat-modeling/10-spoofing.md",
+    "web-hacking/01-methodology/02-threat-modeling/09-stride-threat-modeling.md",
+    "web-hacking/01-methodology/02-threat-modeling/08-threat-model-preparation.md",
+    "Pasted image 20261211214717.png",
+    "Pasted image 20261211214632.png",
+    "Pasted image 20261211214548.png",
+    "web-hacking/01-methodology/02-threat-modeling/07-crown-jewels-and-nightmare-scenarios.md",
+    "web-hacking/01-methodology/02-threat-modeling/06-security-controls.md",
+    "web-hacking/01-methodology/02-threat-modeling/05-document-notable-ojects.md",
+    "web-hacking/01-methodology/02-threat-modeling/04-identifying-mechanisms-and-trust-boundaries.md",
+    "web-hacking/01-methodology/02-threat-modeling/03-application-purpose-and-architecture.md",
+    "README.md",
+    "web-hacking/01-methodology/02-threat-modeling/01-threat-modeling.md",
+    "api-hacking/03-fuzzing/10-testing-request-methods-with-wfuzz.md",
+    "web-hacking/01-methodology/02-threat-modeling",
+    "api-hacking/03-fuzzing/09-fuzzing-wide-for-improper-assets-management.md",
+    "images/Pasted image 20261211100513.png",
+    "api-hacking/03-fuzzing/08-fuzzing-deep-with-wfuzz.md",
+    "api-hacking/03-fuzzing/07-fuzzing-deep-with-burp.md",
     "images/Pasted image 20261211085637.png",
     "api-hacking/03-fuzzing/06-fuzzing-wide-with-postman.md",
-    "api-hacking/03-fuzzing/fuzzing-deep-with-burp.md",
     "api-hacking/03-fuzzing/Untitled",
     "api-hacking/02-classic-auth-attack/01-brute-forcing/04-password-spraying.md",
     "api-hacking/02-classic-auth-attack/01-brute-forcing/04-including-base64-auth-in-brute-force-attacks.md",
@@ -264,35 +289,13 @@
     "images/Pasted image 20261210083543.png",
     "images/Pasted image 20261210083528.png",
     "images/Pasted image 20261210081009.png",
-    "images/Pasted image 20261210080906.png",
-    "api-hacking/03-fuzzing/05-fuzzing-wide-and-deep.md",
-    "api-hacking/03-fuzzing/04-detecting-anomalies.md",
-    "api-hacking/01-recon/03-info-disclosures.md",
-    "api-hacking/03-fuzzing/03-choosing-fuzzing-payloads.md",
-    "api-hacking/03-fuzzing/01-fuzzing.md",
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse/01-recognizing-and-analyzing-JWTs.md",
     "api-hacking/03-fuzzing",
-    "api-hacking/Untitled.md",
-    "web-hacking/graphql/01-fundamentals.md",
-    "web-hacking/graphql/02-attacking-graphql.md",
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse/04-the-jwt-crack-attack.md",
     "api-hacking/02-classic-auth-attack/04-fuzing",
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse/03-the-algorithm-switch-attack.md",
-    "web-hacking/01-methodology/01-application-analysis/03-javascript.md",
     "web-hacking/graphql",
-    "web-hacking/01-methodology/01-application-analysis/01-the-big-6-questions.md",
-    "web-hacking/01-methodology/01-application-analysis/05-heat-mapping.md",
-    "web-hacking/01-methodology/01-application-analysis/04-parameter-analysis.md",
-    "web-hacking/01-methodology/01-application-analysis/02-spidering.md",
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse/02-the none-attack.md",
-    "README.md",
     "api-hacking/02-classic-auth-attack/03-JWT-abuse",
-    "Pasted image 20261203102424.png",
     "images",
-    "images/Pasted image 20261203101503.png",
     "web-hacking/01-methodology/01-application-analysis",
     "web-hacking/01-methodology",
-    "web-hacking",
-    "api-hacking"
+    "web-hacking"
   ]
 }
