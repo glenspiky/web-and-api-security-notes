@@ -82,3 +82,18 @@ Is when the API leaks information it shouldn't eg: Field guessing where the serv
 
 ## 04. CSRF
 Graphql can be vulnerable to CSRF if it accepts get request and uses cookies a walk around can be changing x-content-type `header to x-www-form-urlencoded` and see if the server processes it
+
+
+### What is CrackQL?
+
+**CrackQL is a GraphQL security testing tool.**
+
+It was designed to test whether GraphQL APIs have authentication vulnerabilities, particularly weaknesses involving login mutations.
+
+It can help investigate:
+
+- GraphQL authentication mechanisms.
+- Login mutations.
+- Password-related weaknesses.
+- Authentication rate limiting.
+- Account lockout protections.

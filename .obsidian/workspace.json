@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "web-hacking/graphql/02-attacking-graphql.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "02-attacking-graphql"
             }
           },
           {
@@ -56,16 +56,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
+                "file": "api-hacking/03-fuzzing/11-fuzzing-deeper-to avoid-input sanitization.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "15-elevation-of-privileges"
+              "title": "11-fuzzing-deeper-to avoid-input sanitization"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       },
       {
         "id": "ec1f16ebe3944251",
@@ -249,21 +248,29 @@
       "bases:Create new base": false
     }
   },
-  "active": "81c74e943c4b1a0d",
+  "active": "8d2a4624d0145afb",
   "lastOpenFiles": [
-    "api-hacking/02-classic-auth-attack/02-forging-tokens/brute-forcing-predictable-tokens.md",
+    "web-hacking/graphql/01-fundamentals.md",
+    "api-hacking/04-exploiting-autorizaion/A-B-testing-for-BOLA.md",
+    "api-hacking/04-exploiting-autorizaion/01-locating-resource-IDs.md",
+    "api-hacking/03-fuzzing/fuzzing-for-directory-transversal.md",
+    "api-hacking/04-exploiting-autorizaion",
+    "api-hacking/03-fuzzing/11-fuzzing-deeper-to avoid-input sanitization.md",
+    "api-hacking/03-fuzzing/10-testing-request-methods-with-wfuzz.md",
+    "Welcome.md",
     "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
+    "api-hacking/02-classic-auth-attack/02-forging-tokens/brute-forcing-predictable-tokens.md",
     "web-hacking/01-methodology/02-threat-modeling/14-denial-of-service.md",
     "web-hacking/01-methodology/02-threat-modeling/13-information-disclosure.md",
-    "Pasted image 20261212100236.png",
+    "images/Pasted image 20261212100236.png",
     "web-hacking/01-methodology/02-threat-modeling/12-repudiation.md",
     "web-hacking/01-methodology/02-threat-modeling/11-tampering.md",
     "web-hacking/01-methodology/02-threat-modeling/10-spoofing.md",
     "web-hacking/01-methodology/02-threat-modeling/09-stride-threat-modeling.md",
     "web-hacking/01-methodology/02-threat-modeling/08-threat-model-preparation.md",
-    "Pasted image 20261211214717.png",
-    "Pasted image 20261211214632.png",
-    "Pasted image 20261211214548.png",
+    "images/Pasted image 20261211214717.png",
+    "images/Pasted image 20261211214632.png",
+    "images/Pasted image 20261211214548.png",
     "web-hacking/01-methodology/02-threat-modeling/07-crown-jewels-and-nightmare-scenarios.md",
     "web-hacking/01-methodology/02-threat-modeling/06-security-controls.md",
     "web-hacking/01-methodology/02-threat-modeling/05-document-notable-ojects.md",
@@ -271,20 +278,13 @@
     "web-hacking/01-methodology/02-threat-modeling/03-application-purpose-and-architecture.md",
     "README.md",
     "web-hacking/01-methodology/02-threat-modeling/01-threat-modeling.md",
-    "api-hacking/03-fuzzing/10-testing-request-methods-with-wfuzz.md",
     "web-hacking/01-methodology/02-threat-modeling",
     "api-hacking/03-fuzzing/09-fuzzing-wide-for-improper-assets-management.md",
     "images/Pasted image 20261211100513.png",
     "api-hacking/03-fuzzing/08-fuzzing-deep-with-wfuzz.md",
     "api-hacking/03-fuzzing/07-fuzzing-deep-with-burp.md",
     "images/Pasted image 20261211085637.png",
-    "api-hacking/03-fuzzing/06-fuzzing-wide-with-postman.md",
     "api-hacking/03-fuzzing/Untitled",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/04-password-spraying.md",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/04-including-base64-auth-in-brute-force-attacks.md",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/02-passed-reset-and-MFA-brute-force-attack.md",
-    "api-hacking/02-classic-auth-attack/01-brute-forcing/01-passwd-brute-force-attacks.md",
-    "api-hacking/03-fuzzing/02-effective-fuzzing.md",
     "images/Pasted image 20261210083555.png",
     "images/Pasted image 20261210083543.png",
     "images/Pasted image 20261210083528.png",
@@ -295,7 +295,6 @@
     "api-hacking/02-classic-auth-attack/03-JWT-abuse",
     "images",
     "web-hacking/01-methodology/01-application-analysis",
-    "web-hacking/01-methodology",
-    "web-hacking"
+    "web-hacking/01-methodology"
   ]
 }
