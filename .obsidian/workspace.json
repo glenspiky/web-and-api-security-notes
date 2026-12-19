@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "api-hacking/04-exploiting-autorizaion/05-A-B-A-testing-for-BFLA.md",
+                "file": "api-hacking/04-exploiting-autorizaion/07-authorization-hacking-tips.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05-A-B-A-testing-for-BFLA"
+              "title": "07-authorization-hacking-tips"
             }
           },
           {
@@ -28,12 +28,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recon/01-docs.md",
+                "file": "api-hacking/05-assignment/01-Introduction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01-docs"
+              "title": "01-Introduction"
+            }
+          },
+          {
+            "id": "46fd890d9d783e32",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "api-hacking/05-assignment/05-finding-mass-assignment-variables-by-fuzzing-for-unknown-variables.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "05-finding-mass-assignment-variables-by-fuzzing-for-unknown-variables"
+            }
+          },
+          {
+            "id": "5bc76d5ba8fdae6c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "api-hacking/05-assignment/08-combining-BFLA-and-mass-assignment.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "08-combining-BFLA-and-mass-assignment"
             }
           },
           {
@@ -64,7 +92,8 @@
               "title": "11-fuzzing-deeper-to avoid-input sanitization"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       },
       {
         "id": "ec1f16ebe3944251",
@@ -143,8 +172,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b1a9fdb6f14b28ca",
@@ -249,10 +277,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "8d2a4624d0145afb",
+  "active": "5bc76d5ba8fdae6c",
   "lastOpenFiles": [
-    "api-hacking/04-exploiting-autorizaion/04-finding-BFLAs.md",
+    "api-hacking/05-assignment/07-automating-mass-assignment-attacks-with-arjun-and-burp.md",
+    "api-hacking/05-assignment/08-combining-BFLA-and-mass-assignment.md",
+    "api-hacking/05-assignment/06-blind-mass-assignment-attacks.md",
+    "api-hacking/05-assignment/05-finding-mass-assignment-variables-by-fuzzing-for-unknown-variables.md",
+    "api-hacking/05-assignment/04-finding-mass-assignment-variables-in-documentations.md",
+    "api-hacking/05-assignment/03-unauthorized-access-to-organizations.md",
+    "api-hacking/05-assignment/02-finding-mass-assignment-targets.md",
+    "api-hacking/05-assignment/01-Introduction.md",
+    "exam.md",
+    "exam 1.md",
+    "api-hacking/04-exploiting-autorizaion/07-authorization-hacking-tips.md",
+    "api-hacking/05-assignment",
+    "images/Pasted image 20261217093428.png",
+    "api-hacking/04-exploiting-autorizaion/06-testing-BFLA-in-postman.md",
     "api-hacking/04-exploiting-autorizaion/05-A-B-A-testing-for-BFLA.md",
+    "api-hacking/04-exploiting-autorizaion/04-finding-BFLAs.md",
     "api-hacking/04-exploiting-autorizaion/03-side-channel-BOLA.md",
     "images/Pasted image 20261216074423.png",
     "api-hacking/04-exploiting-autorizaion/02-A-B-testing-for-BOLA.md",
@@ -269,33 +311,19 @@
     "Welcome.md",
     "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
     "api-hacking/02-classic-auth-attack/02-forging-tokens/brute-forcing-predictable-tokens.md",
-    "web-hacking/01-methodology/02-threat-modeling/14-denial-of-service.md",
-    "web-hacking/01-methodology/02-threat-modeling/13-information-disclosure.md",
     "images/Pasted image 20261212100236.png",
-    "web-hacking/01-methodology/02-threat-modeling/12-repudiation.md",
-    "web-hacking/01-methodology/02-threat-modeling/11-tampering.md",
-    "web-hacking/01-methodology/02-threat-modeling/10-spoofing.md",
-    "web-hacking/01-methodology/02-threat-modeling/09-stride-threat-modeling.md",
-    "web-hacking/01-methodology/02-threat-modeling/08-threat-model-preparation.md",
     "images/Pasted image 20261211214717.png",
     "images/Pasted image 20261211214632.png",
     "images/Pasted image 20261211214548.png",
-    "web-hacking/01-methodology/02-threat-modeling/07-crown-jewels-and-nightmare-scenarios.md",
-    "web-hacking/01-methodology/02-threat-modeling/06-security-controls.md",
-    "web-hacking/01-methodology/02-threat-modeling/05-document-notable-ojects.md",
-    "web-hacking/01-methodology/02-threat-modeling/04-identifying-mechanisms-and-trust-boundaries.md",
-    "web-hacking/01-methodology/02-threat-modeling/03-application-purpose-and-architecture.md",
     "web-hacking/01-methodology/02-threat-modeling",
     "images/Pasted image 20261211100513.png",
     "images/Pasted image 20261211085637.png",
     "api-hacking/03-fuzzing/Untitled",
     "images/Pasted image 20261210083555.png",
-    "images/Pasted image 20261210083543.png",
     "api-hacking/03-fuzzing",
     "api-hacking/02-classic-auth-attack/04-fuzing",
     "web-hacking/graphql",
     "api-hacking/02-classic-auth-attack/03-JWT-abuse",
-    "images",
-    "web-hacking/01-methodology/01-application-analysis"
+    "images"
   ]
 }
