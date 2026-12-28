@@ -56,12 +56,49 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "api-hacking/05-assignment/08-combining-BFLA-and-mass-assignment.md",
+                "file": "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "08-combining-BFLA-and-mass-assignment"
+              "title": "15-elevation-of-privileges"
+            }
+          },
+          {
+            "id": "bd8a7ad7dad5cf68",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "api-hacking/06-injection/01-discovering-injection-vulnerabilities.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "01-discovering-injection-vulnerabilities"
+            }
+          },
+          {
+            "id": "520765467e9061e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "api-hacking/06-injection/02-XSS.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "02-XSS"
             }
           },
           {
@@ -93,7 +130,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       },
       {
         "id": "ec1f16ebe3944251",
@@ -277,10 +314,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "5bc76d5ba8fdae6c",
+  "active": "520765467e9061e6",
   "lastOpenFiles": [
-    "api-hacking/05-assignment/07-automating-mass-assignment-attacks-with-arjun-and-burp.md",
+    "api-hacking/06-injection/01-discovering-injection-vulnerabilities.md",
+    "api-hacking/06-injection/02-XSS.md",
+    "web-hacking/01-methodology/02-threat-modeling/16-spoofing.md",
+    "api-hacking/06-injection",
+    "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
     "api-hacking/05-assignment/08-combining-BFLA-and-mass-assignment.md",
+    "api-hacking/05-assignment/07-automating-mass-assignment-attacks-with-arjun-and-burp.md",
     "api-hacking/05-assignment/06-blind-mass-assignment-attacks.md",
     "api-hacking/05-assignment/05-finding-mass-assignment-variables-by-fuzzing-for-unknown-variables.md",
     "api-hacking/05-assignment/04-finding-mass-assignment-variables-in-documentations.md",
@@ -307,10 +349,6 @@
     "api-hacking/03-fuzzing/fuzzing-for-directory-transversal.md",
     "api-hacking/04-exploiting-autorizaion",
     "api-hacking/03-fuzzing/11-fuzzing-deeper-to avoid-input sanitization.md",
-    "api-hacking/03-fuzzing/10-testing-request-methods-with-wfuzz.md",
-    "Welcome.md",
-    "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
-    "api-hacking/02-classic-auth-attack/02-forging-tokens/brute-forcing-predictable-tokens.md",
     "images/Pasted image 20261212100236.png",
     "images/Pasted image 20261211214717.png",
     "images/Pasted image 20261211214632.png",
@@ -323,7 +361,6 @@
     "api-hacking/03-fuzzing",
     "api-hacking/02-classic-auth-attack/04-fuzing",
     "web-hacking/graphql",
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse",
-    "images"
+    "api-hacking/02-classic-auth-attack/03-JWT-abuse"
   ]
 }

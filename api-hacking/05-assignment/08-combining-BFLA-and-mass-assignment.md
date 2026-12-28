@@ -18,7 +18,6 @@ At this point, Ash could deface other user accounts, but not much more. However,
 Ash could disable Brock’s MFA settings, making it easier to gain access to Brock’s account. Moreover, Ash could replace Brock’s email with his own. If Ash were to send the following request and get a successful response, he could gain access to Brock’s account:
 
 ```http
-
 PUT /api/v1/account/update
 Token:UserA-Token
 --snip--
