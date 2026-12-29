@@ -1,6 +1,6 @@
 It is Good to save Successful authentication requests so that you can repeat them when needed as tokens could be set to expire quickly.
 - Save your token to a collection or a variable so that you are able to refer to it quickly
-- use ffuf to map out a target’s attack surface as an unauthenticated user, but adding an authentication header (or using a raw request file) will greatly improve your results *refer to*  [[kite-runner]]
+- use ffuf to map out a target’s attack surface as an unauthenticated user, but adding an authentication header (or using a raw request file) will greatly improve your results *refer to*  [[01-kite-runner]]
 
 ### Performing Privileged Actions
 If you've gained access to an API's doc, any sort of admin actions should grab your attention.

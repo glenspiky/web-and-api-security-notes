@@ -90,7 +90,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "api-hacking/06-injection/02-XSS.md",
+                "file": "web-hacking/02-web-app-kacker-handbook/01-core-defense-mechanisms.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -98,7 +98,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "02-XSS"
+              "title": "01-core-defense-mechanisms"
             }
           },
           {
@@ -316,8 +316,15 @@
   },
   "active": "520765467e9061e6",
   "lastOpenFiles": [
-    "api-hacking/06-injection/01-discovering-injection-vulnerabilities.md",
+    "api-hacking/06-injection/05-noSQL-injection.md",
+    "web-hacking/02-web-app-kacker-handbook/01-core-defense-mechanisms.md",
+    "web-hacking/02-web-app-kacker-handbook",
+    "api-hacking/06-injection/04-SQL-injection.md",
+    "tools/02-SQLmap.md",
+    "tools/01-kite-runner.md",
+    "api-hacking/06-injection/03-XAS.md",
     "api-hacking/06-injection/02-XSS.md",
+    "api-hacking/06-injection/01-discovering-injection-vulnerabilities.md",
     "web-hacking/01-methodology/02-threat-modeling/16-spoofing.md",
     "api-hacking/06-injection",
     "web-hacking/01-methodology/02-threat-modeling/15-elevation-of-privileges.md",
@@ -340,15 +347,9 @@
     "api-hacking/04-exploiting-autorizaion/03-side-channel-BOLA.md",
     "images/Pasted image 20261216074423.png",
     "api-hacking/04-exploiting-autorizaion/02-A-B-testing-for-BOLA.md",
-    "bug-bounty-writeups/01-self-XXS-to-ATO-via-site-features.md",
     "images/Pasted image 20261215220035.png",
-    "web-hacking/graphql/02-attacking-graphql.md",
     "bug-bounty-writeups",
-    "web-hacking/graphql/01-fundamentals.md",
-    "api-hacking/04-exploiting-autorizaion/01-locating-resource-IDs.md",
-    "api-hacking/03-fuzzing/fuzzing-for-directory-transversal.md",
     "api-hacking/04-exploiting-autorizaion",
-    "api-hacking/03-fuzzing/11-fuzzing-deeper-to avoid-input sanitization.md",
     "images/Pasted image 20261212100236.png",
     "images/Pasted image 20261211214717.png",
     "images/Pasted image 20261211214632.png",
@@ -360,7 +361,6 @@
     "images/Pasted image 20261210083555.png",
     "api-hacking/03-fuzzing",
     "api-hacking/02-classic-auth-attack/04-fuzing",
-    "web-hacking/graphql",
-    "api-hacking/02-classic-auth-attack/03-JWT-abuse"
+    "web-hacking/03-graphql"
   ]
 }
